@@ -1,0 +1,38 @@
+name: Daily Live-Water Feed Refresh
+
+on:
+  schedule:
+    # 23:30 UTC == 07:30 Asia/Shanghai
+    - cron: '30 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch public live-water feeds
+        run: python3 scripts/fetch_public_feeds.py
+
+      - name: Commit and push if updated
+        run: |
+          if git diff --quiet docs/; then
+            echo "No feed changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/tc-8f3a9c12/data/live-feed.json docs/fr-4d9e1b76/data/live-feed.json
+          git commit -m "chore(feed): daily live-water refresh"
+          git push

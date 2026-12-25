@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "金规沙盘 · 银行业务与监管报送全景",
+  "short_name": "金规沙盘",
+  "description": "公开法定规范版：银行业务分录穿透 1104 / EAST / 人行统计 / 一表通、二代征信推演与公开罚单 SQL 检核沙盘。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FBF7EF",
+  "theme_color": "#261C17",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

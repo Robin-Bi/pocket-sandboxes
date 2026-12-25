@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "极客沙盘 · 软件与安全实验室",
+  "short_name": "极客沙盘",
+  "description": "Linux 内核、网络安全、六语切片、分布式架构与每日活水破案离线沙盘。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#183028",
+  "theme_color": "#183028",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

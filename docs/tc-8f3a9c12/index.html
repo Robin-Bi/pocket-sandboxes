@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#183028">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="极客沙盘">
+<title>极客沙盘 · TechCraft</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+
+<!-- Local Passcode Gate -->
+<div id="pin-gate" class="pin-gate" aria-hidden="true">
+  <div class="pin-card">
+    <div class="pin-badge">極</div>
+    <h1 class="pin-title">极客沙盘</h1>
+    <p class="pin-sub">输入 4 位本地通行码解锁</p>
+    <div class="pin-dots" id="pin-dots">
+      <span></span><span></span><span></span><span></span>
+    </div>
+    <p class="pin-err" id="pin-err"></p>
+    <div class="pin-pad" id="pin-pad">
+      <button type="button" data-key="1">1</button>
+      <button type="button" data-key="2">2</button>
+      <button type="button" data-key="3">3</button>
+      <button type="button" data-key="4">4</button>
+      <button type="button" data-key="5">5</button>
+      <button type="button" data-key="6">6</button>
+      <button type="button" data-key="7">7</button>
+      <button type="button" data-key="8">8</button>
+      <button type="button" data-key="9">9</button>
+      <button type="button" data-key="clear" class="pin-fn">清空</button>
+      <button type="button" data-key="0">0</button>
+      <button type="button" data-key="del" class="pin-fn">⌫</button>
+    </div>
+    <p class="pin-foot">纯本地校验 · 离线可用 · 零云端上传</p>
+  </div>
+</div>
+
+<!-- App Shell -->
+<div id="app" class="app hidden">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-seal">極</span>
+      <div class="brand-text">
+        <span class="brand-name">极客沙盘</span>
+        <span class="brand-meta" id="feed-status">离线底池就绪</span>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button id="btn-install" class="icon-btn hidden" type="button" title="添加到主屏幕" aria-label="添加到主屏幕">＋主屏</button>
+      <button id="btn-mute" class="icon-btn" type="button" title="开关微动音效" aria-label="开关微动音效">🔊</button>
+      <button id="btn-lock" class="icon-btn" type="button" title="锁定" aria-label="锁定">🔒</button>
+    </div>
+  </header>
+
+  <main class="main" id="main-scroll">
+    <section id="tab-mystery" class="tab-panel active"></section>
+    <section id="tab-stepper" class="tab-panel"></section>
+    <section id="tab-langs" class="tab-panel"></section>
+    <section id="tab-vault" class="tab-panel"></section>
+  </main>
+
+  <nav class="tabbar" aria-label="主导航">
+    <button type="button" class="tab-btn active" data-tab="mystery">
+      <span class="tab-ico">◈</span>
+      <span class="tab-lbl">活水破案</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="stepper">
+      <span class="tab-ico">⌘</span>
+      <span class="tab-lbl">底层步进</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="langs">
+      <span class="tab-ico">▦</span>
+      <span class="tab-lbl">六语切片</span>
+    </button>
+    <button type="button" class="tab-btn" data-tab="vault">
+      <span class="tab-ico">✎</span>
+      <span class="tab-lbl">急救认知</span>
+    </button>
+  </nav>
+</div>
+
+<!-- Install Guide Sheet -->
+<div id="install-sheet" class="sheet hidden" role="dialog" aria-modal="true">
+  <div class="sheet-card">
+    <div class="sheet-head">
+      <h3>添加到 iPhone 主屏幕</h3>
+      <button type="button" class="sheet-close" id="install-close">✕</button>
+    </div>
+    <ol class="install-steps">
+      <li>在 <strong>Safari</strong> 中打开本页面</li>
+      <li>点击底部工具栏的 <strong>分享</strong> 按钮（方框带向上箭头）</li>
+      <li>向下滑动选择 <strong>「添加到主屏幕」</strong> → 点击「添加」</li>
+    </ol>
+    <p class="sheet-note">添加后将以独立全屏 App 运行，支持地铁/飞行模式离线秒开，不占 Apple 签名名额。</p>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="./core-deck.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:36:17+08:00",
+  "updated_at": "2026-12-26T11:16:15+08:00",
   "source_status": {
     "cisa_kev": "ok:8",
     "cloudflare_blog": "ok:5",
@@ -162,6 +162,42 @@
       "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
       "cmd": "",
       "url": "https://blog.cloudflare.com/global-rate-limiting/"
+    },
+    {
+      "id": "linux 内核-675d5f1df06b",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Fri, 25 Dec 2026",
+      "title": "Ruby 4.1 released",
+      "summary": "As is customary, the Ruby project has made its annual Christmas release. Version 4.1.0 of Ruby is now available. Notable changes in this release include reduced memory usage, post-quantum c…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1116502/"
+    },
+    {
+      "id": "linux 内核-454c5edaf324",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Fri, 25 Dec 2026",
+      "title": "Anacron backdoor discovered in Debian",
+      "summary": "Charlie Schaezlein reported a backdoor in anacron in Debian packages, affecting versions 2.3-46 through 2.3-53, that was added in December 2025 as a bug fix . His announcement contains deta…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1116500/"
+    },
+    {
+      "id": "linux 内核-497bede6a84e",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Fri, 25 Dec 2026",
+      "title": "Security updates for Friday",
+      "summary": "Security updates have been issued by Debian (c-ares), Fedora (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), Mag…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1116495/"
     },
     {
       "id": "linux 内核-acb43da75e90",

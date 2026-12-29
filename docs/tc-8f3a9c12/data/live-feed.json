@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:07:33+08:00",
+  "updated_at": "2026-12-29T12:48:59+08:00",
   "source_status": {
     "cisa_kev": "ok:8",
     "cloudflare_blog": "ok:5",
@@ -7,6 +7,42 @@
     "mode": "online"
   },
   "items": [
+    {
+      "id": "cisa-2c42f1f4e0ec",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · SonicWall",
+      "date": "2026-12-28",
+      "title": "CVE-2026-152654：SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vul…",
+      "summary": "SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacke…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：SonicWall SMA1000 Appliances / CVE-2026-152654",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654"
+    },
+    {
+      "id": "cisa-6bf23031f66b",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Six Apart",
+      "date": "2026-12-28",
+      "title": "CVE-2026-139968：Six Apart Movable Type Code Injection Vulnerability",
+      "summary": "Six Apart Movable Type — Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Six Apart Movable Type / CVE-2026-139968",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968"
+    },
+    {
+      "id": "cisa-6fe9cb862a82",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Rocket Software",
+      "date": "2026-12-28",
+      "title": "CVE-2026-155261：Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vul…",
+      "summary": "Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated att…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Rocket Software Rocket Terminal Emulator / CVE-2026-155261",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
+    },
     {
       "id": "cisa-3676934f9bff",
       "tag": "KEV 实exploit",
@@ -66,42 +102,6 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
       "cmd": "# 资产排查关键词：ServiceNow ServiceNow AI Platform / CVE-2026-138442",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
-    },
-    {
-      "id": "cisa-d4c43eaf4541",
-      "tag": "KEV 实exploit",
-      "severity": "crit",
-      "source": "CISA KEV · Apple",
-      "date": "2026-12-22",
-      "title": "CVE-2026-145459：Apple iOS and iPadOS SQL Injection Vulnerability",
-      "summary": "Apple iOS and iPadOS — Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execu…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
-      "cmd": "# 资产排查关键词：Apple iOS and iPadOS / CVE-2026-145459",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
-    },
-    {
-      "id": "cisa-b4182fd28eb5",
-      "tag": "KEV 实exploit",
-      "severity": "crit",
-      "source": "CISA KEV · Acronis",
-      "date": "2026-12-18",
-      "title": "CVE-2026-152070：Acronis Backup Improper Authorization Vulnerability",
-      "summary": "Acronis Acronis Backup — Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
-      "cmd": "# 资产排查关键词：Acronis Acronis Backup / CVE-2026-152070",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
-    },
-    {
-      "id": "cisa-eb906922cffc",
-      "tag": "KEV 实exploit",
-      "severity": "crit",
-      "source": "CISA KEV · Acronis",
-      "date": "2026-12-18",
-      "title": "CVE-2026-152079：Acronis Backup OS Command Injection Vulnerability",
-      "summary": "Acronis Acronis Backup — Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
-      "cmd": "# 资产排查关键词：Acronis Acronis Backup / CVE-2026-152079",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
     },
     {
       "id": "架构/网络-4c94ebec3870",
@@ -164,6 +164,54 @@
       "url": "https://blog.cloudflare.com/global-rate-limiting/"
     },
     {
+      "id": "linux 内核-d0a39f403ef0",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Mon, 28 Dec 2026",
+      "title": "A pause for man-pages maintenance",
+      "summary": "Alejandro Colomar, the maintainer of the Linux man pages (among other things), has let it be known that support for this work has dried up. I'm sorry, but I cannot sustain this work economi…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1116771/"
+    },
+    {
+      "id": "linux 内核-8013202934e1",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Mon, 28 Dec 2026",
+      "title": "[$] File descriptors with strings attached",
+      "summary": "A process that possesses a file descriptor can normally read from or write to it, depending on how the file was opened. But holding a file descriptor also enables a wide range of other acti…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1114754/"
+    },
+    {
+      "id": "linux 内核-0898dd30d105",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Mon, 28 Dec 2026",
+      "title": "OpenSSH 10.7 released",
+      "summary": "OpenSSH 10.7 has been released with \" an unprecedented number of bug fixes \". This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1116736/"
+    },
+    {
+      "id": "linux 内核-44a0ab583139",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Mon, 28 Dec 2026",
+      "title": "Security updates for Monday",
+      "summary": "Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, f…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1116733/"
+    },
+    {
       "id": "linux 内核-675d5f1df06b",
       "tag": "Linux 内核",
       "severity": "live",
@@ -174,6 +222,42 @@
       "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
       "cmd": "",
       "url": "https://lwn.net/Articles/1116502/"
+    },
+    {
+      "id": "cisa-d4c43eaf4541",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Apple",
+      "date": "2026-12-22",
+      "title": "CVE-2026-145459：Apple iOS and iPadOS SQL Injection Vulnerability",
+      "summary": "Apple iOS and iPadOS — Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execu…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Apple iOS and iPadOS / CVE-2026-145459",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459"
+    },
+    {
+      "id": "cisa-b4182fd28eb5",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Acronis",
+      "date": "2026-12-18",
+      "title": "CVE-2026-152070：Acronis Backup Improper Authorization Vulnerability",
+      "summary": "Acronis Acronis Backup — Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Acronis Acronis Backup / CVE-2026-152070",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070"
+    },
+    {
+      "id": "cisa-eb906922cffc",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Acronis",
+      "date": "2026-12-18",
+      "title": "CVE-2026-152079：Acronis Backup OS Command Injection Vulnerability",
+      "summary": "Acronis Acronis Backup — Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Acronis Acronis Backup / CVE-2026-152079",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
     },
     {
       "id": "linux 内核-454c5edaf324",

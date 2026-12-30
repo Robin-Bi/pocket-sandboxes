@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:48:59+08:00",
+  "updated_at": "2026-12-30T11:39:46+08:00",
   "source_status": {
     "cisa_kev": "ok:8",
     "cloudflare_blog": "ok:5",
@@ -7,6 +7,54 @@
     "mode": "online"
   },
   "items": [
+    {
+      "id": "cisa-972fceb93f8c",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Validator",
+      "date": "2026-12-29",
+      "title": "CVE-2026-161211：Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "summary": "Validator Nu.Validator — Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affec…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Validator Nu.Validator / CVE-2026-161211",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
+    },
+    {
+      "id": "cisa-43d67cc499d2",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · pluginsGLPI",
+      "date": "2026-12-29",
+      "title": "CVE-2026-52728：pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "summary": "pluginsGLPI GenericObject — pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObj…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：pluginsGLPI GenericObject / CVE-2026-52728",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
+    },
+    {
+      "id": "cisa-3d229c16c763",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · GLPI Project / Teclib",
+      "date": "2026-12-29",
+      "title": "CVE-2020-15175：Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "summary": "GLPI Project / Teclib GLPI — Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafte…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：GLPI Project / Teclib GLPI / CVE-2020-15175",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+    },
+    {
+      "id": "cisa-a385cba4eca2",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · CAREL",
+      "date": "2026-12-29",
+      "title": "CVE-2026-149358：CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "summary": "CAREL boss Supervisors — CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：CAREL boss Supervisors / CVE-2026-149358",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+    },
     {
       "id": "cisa-2c42f1f4e0ec",
       "tag": "KEV 实exploit",
@@ -54,54 +102,6 @@
       "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
       "cmd": "# 资产排查关键词：Quantum CatDV / CVE-2026-156442",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
-    },
-    {
-      "id": "cisa-4755c32bea90",
-      "tag": "KEV 实exploit",
-      "severity": "crit",
-      "source": "CISA KEV · Quantum",
-      "date": "2026-12-23",
-      "title": "CVE-2026-156441：Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-      "summary": "Quantum CatDV — Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an adm…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
-      "cmd": "# 资产排查关键词：Quantum CatDV / CVE-2026-156441",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-    },
-    {
-      "id": "cisa-a89560cbe1a6",
-      "tag": "KEV 实exploit",
-      "severity": "crit",
-      "source": "CISA KEV · Six Apart",
-      "date": "2026-12-23",
-      "title": "CVE-2026-125615：Six Apart Movable Type OS Command Injection Vulnerability",
-      "summary": "Six Apart Movable Type — Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system command…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
-      "cmd": "# 资产排查关键词：Six Apart Movable Type / CVE-2026-125615",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-    },
-    {
-      "id": "cisa-35a2d1b5f324",
-      "tag": "KEV 实exploit",
-      "severity": "crit",
-      "source": "CISA KEV · Six Apart",
-      "date": "2026-12-23",
-      "title": "CVE-2026-144980：Six Apart Movable Type Observable Discrepancy Vulnerability",
-      "summary": "Six Apart Movable Type — Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
-      "cmd": "# 资产排查关键词：Six Apart Movable Type / CVE-2026-144980",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
-    },
-    {
-      "id": "cisa-6d5ecfa91991",
-      "tag": "KEV 实exploit",
-      "severity": "crit",
-      "source": "CISA KEV · ServiceNow",
-      "date": "2026-12-22",
-      "title": "CVE-2026-138442：ServiceNow AI Platform Unsafe Reflection Vulnerability",
-      "summary": "ServiceNow ServiceNow AI Platform — ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker t…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
-      "cmd": "# 资产排查关键词：ServiceNow ServiceNow AI Platform / CVE-2026-138442",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
     },
     {
       "id": "架构/网络-4c94ebec3870",
@@ -164,6 +164,30 @@
       "url": "https://blog.cloudflare.com/global-rate-limiting/"
     },
     {
+      "id": "linux 内核-e245e8314494",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Tue, 29 Dec 2026",
+      "title": "[$] In-place memory conversion for confidential VMs",
+      "summary": "Confidential computing—the use of hardware to keep virtual-machine (VM) memory private from the host—was a popular topic at KVM Forum 2026, accounting for about a fifth of the talks. This a…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1113887/"
+    },
+    {
+      "id": "linux 内核-7ebfac5ac176",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Tue, 29 Dec 2026",
+      "title": "Security updates for Tuesday",
+      "summary": "Security updates have been issued by Debian (condor, imagemagick, mariadb, pound, and xen), Fedora (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1116900/"
+    },
+    {
       "id": "linux 内核-d0a39f403ef0",
       "tag": "Linux 内核",
       "severity": "live",
@@ -198,6 +222,54 @@
       "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
       "cmd": "",
       "url": "https://lwn.net/Articles/1116736/"
+    },
+    {
+      "id": "cisa-4755c32bea90",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Quantum",
+      "date": "2026-12-23",
+      "title": "CVE-2026-156441：Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "summary": "Quantum CatDV — Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an adm…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Quantum CatDV / CVE-2026-156441",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "id": "cisa-a89560cbe1a6",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Six Apart",
+      "date": "2026-12-23",
+      "title": "CVE-2026-125615：Six Apart Movable Type OS Command Injection Vulnerability",
+      "summary": "Six Apart Movable Type — Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system command…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Six Apart Movable Type / CVE-2026-125615",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "id": "cisa-35a2d1b5f324",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Six Apart",
+      "date": "2026-12-23",
+      "title": "CVE-2026-144980：Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "summary": "Six Apart Movable Type — Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Six Apart Movable Type / CVE-2026-144980",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
+    {
+      "id": "cisa-6d5ecfa91991",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · ServiceNow",
+      "date": "2026-12-22",
+      "title": "CVE-2026-138442：ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "summary": "ServiceNow ServiceNow AI Platform — ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker t…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：ServiceNow ServiceNow AI Platform / CVE-2026-138442",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
     },
     {
       "id": "linux 内核-44a0ab583139",

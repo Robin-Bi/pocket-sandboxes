@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:48:45+08:00",
+  "updated_at": "2027-01-01T11:56:05+08:00",
   "source_status": {
     "cisa_kev": "ok:8",
     "cloudflare_blog": "ok:5",
@@ -7,6 +7,18 @@
     "mode": "online"
   },
   "items": [
+    {
+      "id": "cisa-cdc00c465525",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · Halo Service Solutions",
+      "date": "2026-12-31",
+      "title": "CVE-2026-160777：Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel V…",
+      "summary": "Halo Service Solutions HaloPSA — Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attac…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：Halo Service Solutions HaloPSA / CVE-2026-160777",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    },
     {
       "id": "cisa-ffcfaec5e2e2",
       "tag": "KEV 实exploit",
@@ -92,18 +104,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618"
     },
     {
-      "id": "cisa-cfe02c111618",
-      "tag": "KEV 实exploit",
-      "severity": "crit",
-      "source": "CISA KEV · PaperCut",
-      "date": "2026-12-30",
-      "title": "CVE-2026-160619：PaperCut MF Deserialization of Untrusted Data Vulnerability",
-      "summary": "PaperCut MF — PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code wi…",
-      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
-      "cmd": "# 资产排查关键词：PaperCut MF / CVE-2026-160619",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
-    },
-    {
       "id": "架构/网络-4c94ebec3870",
       "tag": "架构/网络",
       "severity": "live",
@@ -164,6 +164,30 @@
       "url": "https://blog.cloudflare.com/global-rate-limiting/"
     },
     {
+      "id": "linux 内核-28c642d6e4e6",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Thu, 31 Dec 2026",
+      "title": "Niri 26.12 released",
+      "summary": "Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, additio…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1117144/"
+    },
+    {
+      "id": "linux 内核-d9278e653510",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Thu, 31 Dec 2026",
+      "title": "Security updates for Thursday",
+      "summary": "Security updates have been issued by Debian (activemq, ark, collectd, imagemagick, kernel, and wpa), Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micr…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1117143/"
+    },
+    {
       "id": "linux 内核-7b33ebaee32b",
       "tag": "Linux 内核",
       "severity": "live",
@@ -198,6 +222,18 @@
       "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
       "cmd": "",
       "url": "https://lwn.net/Articles/1117027/"
+    },
+    {
+      "id": "cisa-cfe02c111618",
+      "tag": "KEV 实exploit",
+      "severity": "crit",
+      "source": "CISA KEV · PaperCut",
+      "date": "2026-12-30",
+      "title": "CVE-2026-160619：PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "summary": "PaperCut MF — PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code wi…",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Not…",
+      "cmd": "# 资产排查关键词：PaperCut MF / CVE-2026-160619",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619"
     },
     {
       "id": "linux 内核-e245e8314494",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:56:05+08:00",
+  "updated_at": "2027-01-02T11:37:33+08:00",
   "source_status": {
     "cisa_kev": "ok:8",
     "cloudflare_blog": "ok:5",
@@ -162,6 +162,18 @@
       "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
       "cmd": "",
       "url": "https://blog.cloudflare.com/global-rate-limiting/"
+    },
+    {
+      "id": "linux 内核-1a2d7126a291",
+      "tag": "Linux 内核",
+      "severity": "live",
+      "source": "LWN.net",
+      "date": "Fri, 01 Jan 2027",
+      "title": "Security updates for Friday",
+      "summary": "Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmwar…",
+      "action": "建议结合痛点 → 解法 → 增量价值拆解，沉淀一条「旧认知 → 新视角」笔记。",
+      "cmd": "",
+      "url": "https://lwn.net/Articles/1117214/"
     },
     {
       "id": "linux 内核-28c642d6e4e6",
